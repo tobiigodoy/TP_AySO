@@ -1,0 +1,55 @@
+sudo apt update
+sudo apt install git
+git --version
+ssh-keygen
+cat ~/.ssh/id_rsa.pub
+ssh-keygen -t rsa -b 4096 -C "tobiasgodoyy7@gmail.com"
+cat ~/.ssh/id_rsa.pub
+ssh-keygen
+cat ~/.ssh/id_rsa.pub
+ls ~/.ssh
+cat ~/.ssh/id_ed25519.pub
+cd
+mkdir regogit
+cd
+mkdir repogit
+cd repogit
+git clone https://github.com/tobiigodoy/TP_AySO.git
+git clone git@github.com:tobiigodoy/TP_AySO.git
+cd TP_AySO
+pwd
+ls -l
+git config --global user.email "tobiasgodoyy7@gmail.com"
+git config --global user.name "tobiigodoy"
+cat /etc/passwd
+man grep
+grep UBUNTU /etc/passwd
+grep ubuntu /etc/passwd
+grep -i Ubuntu /etc/passwd
+grep -i ubuntu /etc/passwd | awk -F: '{print $2}' > datos_usuario.txt
+echo "Usuario=$(whoami)" >> datos_usuario.txt
+cat datos_usuario.txt
+grep "model name" /proc/cpuinfo | head -n1 >> info_pc.txt
+cat info_pc.txt
+grep -v "nologin" /etc/passwd | head -n10 | sort -t: -k7 > lista_ordenada
+cat lista_ordenada
+cat >> README.md << EOF
+
+Alumno: Tobias
+
+División: 115
+
+Turno: Mañana
+
+EOF
+
+mkdir -p ~/TP1/arquitectura/{Clase1,Clase2,Clase3,Clase4,Clase5} ~/TP1/so/{Clase1,Clase2,Clase3,Clase4,Clase5,Clase6}
+ls ~/TP1/arquitectura
+ls ~/TP1/so
+vim script_dir.sh
+chmod +x script_dir.sh
+ls -l script_dir.sh
+git add .
+git commit -m "ADD: agregado 1er ejercicio sobre datos_usuarios.txt"
+git status
+history -a
